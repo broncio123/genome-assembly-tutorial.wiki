@@ -31,4 +31,4 @@ The main techniques include
 These include read alignment, to construct sequence segments called contigs from collapsing reads with overlapping regions into a single sequence. Then, contigs are arranged into scaffolds, which are longer stretches of sequence. Gaps between contigs can be filled in with extra sequencing or prediction of missing regions. After this, we get a draft genome, which can be used for error correction or polishing. This can be done by realigning raw reads to the draft genome and making corrections for small errors, such as miscalled bases. 
   
 ![image](https://github.com/user-attachments/assets/79b62df1-d9bd-4161-8bd3-ee4c11401e3f)
-
+[Source](https://bioinformaticamente.com/2020/12/16/assembly-of-reads/)
