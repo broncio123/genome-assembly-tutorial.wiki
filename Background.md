@@ -16,9 +16,9 @@
 
 **Bacterial genome sequencing**
 
-* Dominant sequencing technologies for bacterial genomes include Illumina, for short reads, and Nanopore technology for long reads. 
+* Dominant sequencing technologies for bacterial genomes include Illumina, for short high-quality reads, and Oxford Nanopore technology (ONT) for long reads, but with high error rates. 
 
-* Illumina performs sequencing by synthesis. While Nanopore performs translocation through a biological pore.
+* Illumina performs sequencing by synthesis. ONT performs translocation through a biological pore.
 
 * Illumina can use single or paired (both sides) *adaptor molecules* attached to DNA fragment (inserts) ends.
 
@@ -26,4 +26,9 @@
 
 The main techniques include
 * Reference-based assembly: Uses a reference genome to map fragment reads against. 
-* De Novo assembly: Algortihmic techniques are employed.  
+* De Novo assembly: A combination of computational techniques are employed to model a genome. 
+
+These include read alignment, to construct sequence segments called contigs from collapsing reads with overlapping regions into a single sequence. Then, contigs are arranged into scaffolds, which are longer stretches of sequence. Gaps between contigs can be filled in with extra sequencing or prediction of missing regions. After this, we get a draft genome, which can be used for error correction or polishing. This can be done by realigning raw reads to the draft genome and making corrections for small errors, such as miscalled bases. 
+  
+![image](https://github.com/user-attachments/assets/79b62df1-d9bd-4161-8bd3-ee4c11401e3f)
+
